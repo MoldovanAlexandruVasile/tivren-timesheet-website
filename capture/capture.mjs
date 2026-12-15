@@ -214,7 +214,8 @@ await shot("history", {
 await go("/export");
 await page.getByText("PDF", { exact: true }).click();
 await shot("export", { preview: () => cardOf(TEXT.preview) });
-await page.getByText(TEXT.previewDocument).click();
+// The Preview button reads "Preview"; its accessible name says what it opens.
+await page.getByLabel(TEXT.previewDocument).first().click();
 await pause(1500);
 await shot("export-preview", { document: () => cardOf(TEXT.documentPreview) });
 

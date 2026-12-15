@@ -2,23 +2,23 @@
   "calendar.summary": {
     "screen": "calendar",
     "x": 544,
-    "y": 150,
+    "y": 278,
     "w": 2288,
-    "h": 612,
+    "h": 524,
     "radius": 24
   },
   "calendar.earned": {
     "screen": "calendar",
     "x": 544,
-    "y": 150,
+    "y": 278,
     "w": 2288,
-    "h": 612,
+    "h": 524,
     "radius": 24
   },
   "calendar.today": {
     "screen": "calendar",
     "x": 2072,
-    "y": 786,
+    "y": 826,
     "w": 760,
     "h": 664,
     "radius": 24
@@ -26,7 +26,7 @@
   "calendar.holidays": {
     "screen": "calendar",
     "x": 2072,
-    "y": 1474,
+    "y": 1514,
     "w": 760,
     "h": 274,
     "radius": 24
@@ -34,31 +34,31 @@
   "calendar.month": {
     "screen": "calendar",
     "x": 544,
-    "y": 786,
+    "y": 826,
     "w": 1496,
-    "h": 1494,
+    "h": 1428,
     "radius": 24
   },
   "calendar-dark.summary": {
     "screen": "calendar-dark",
     "x": 544,
-    "y": 150,
+    "y": 278,
     "w": 2288,
-    "h": 612,
+    "h": 524,
     "radius": 24
   },
   "calendar-dark.earned": {
     "screen": "calendar-dark",
     "x": 544,
-    "y": 150,
+    "y": 278,
     "w": 2288,
-    "h": 612,
+    "h": 524,
     "radius": 24
   },
   "calendar-dark.today": {
     "screen": "calendar-dark",
     "x": 2072,
-    "y": 786,
+    "y": 826,
     "w": 760,
     "h": 664,
     "radius": 24
@@ -66,7 +66,7 @@
   "calendar-dark.holidays": {
     "screen": "calendar-dark",
     "x": 2072,
-    "y": 1474,
+    "y": 1514,
     "w": 760,
     "h": 274,
     "radius": 24
@@ -74,15 +74,15 @@
   "calendar-dark.month": {
     "screen": "calendar-dark",
     "x": 544,
-    "y": 786,
+    "y": 826,
     "w": 1496,
-    "h": 1494,
+    "h": 1428,
     "radius": 24
   },
   "history.worked": {
     "screen": "history",
     "x": 544,
-    "y": 460,
+    "y": 318,
     "w": 560,
     "h": 200,
     "radius": 24
@@ -90,17 +90,17 @@
   "history.daysOff": {
     "screen": "history",
     "x": 1696,
-    "y": 460,
+    "y": 318,
     "w": 560,
     "h": 200,
     "radius": 24
   },
   "export.preview": {
     "screen": "export",
-    "x": 1336,
-    "y": 150,
-    "w": 1496,
-    "h": 994,
+    "x": 544,
+    "y": 136,
+    "w": 2288,
+    "h": 132,
     "radius": 24
   },
   "export-preview.document": {

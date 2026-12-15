@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@600;700&display=swap" rel="stylesheet" />
+<style>
+  /* The social card (og:image), 1200×630: what a shared link to the site shows. */
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { font-family: "Plus Jakarta Sans", sans-serif; background: #f7f5ff; color: #0f172a; position: relative; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(90px); }
+  .b1 { width: 680px; height: 580px; right: -140px; top: -200px; background: #c4b5fd; opacity: .7; }
+  .b2 { width: 520px; height: 440px; left: -200px; bottom: -240px; background: #ddd6fe; opacity: .8; }
+  .b3 { width: 320px; height: 320px; left: 400px; top: 40px; background: #f0abfc; opacity: .18; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; gap: 24px; }
+  .brand { display: flex; align-items: center; gap: 16px; font-size: 38px; font-weight: 800; letter-spacing: -0.03em; color: #2e1065; }
+  .brand img { width: 72px; height: 72px; border-radius: 17px; box-shadow: 0 14px 30px -14px rgba(76, 29, 149, .6); }
+  h1 { font-size: 60px; line-height: 1.05; font-weight: 800; letter-spacing: -0.035em; }
+  h1 .accent { background: linear-gradient(90deg, #6d28d9, #7c3aed 50%, #c026d3); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .pill { align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px; border-radius: 999px; background: #ede9fe; color: #5b21b6; font: 700 22px/1 Inter, sans-serif; }
+  .pill i { width: 11px; height: 11px; border-radius: 50%; background: #10b981; box-shadow: 0 0 0 6px rgba(16, 185, 129, .22); }
+
+  /* The app in a Mac window, running off the right edge like the phone on the Budget card. */
+  .window { position: absolute; left: 690px; top: 96px; width: 820px; border-radius: 14px; overflow: hidden; background: #fff; border: 1px solid #e2e8f0; box-shadow: 0 40px 80px -30px rgba(46, 16, 101, .45), 0 10px 30px -12px rgba(15, 23, 42, .2); }
+  .bar { display: flex; gap: 8px; padding: 12px 14px; border-bottom: 1px solid #e2e8f0; }
+  .bar span { width: 12px; height: 12px; border-radius: 50%; }
+  .window img { display: block; width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="copy">
+  <div class="brand"><img src="../public/icon.png" alt="" />Tivren Timesheet</div>
+  <h1>Timesheets for freelancers, <span class="accent">without the spreadsheet.</span></h1>
+  <span class="pill"><i></i>Free for Mac and Windows</span>
+</div>
+<div class="window">
+  <div class="bar"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+  <img src="raw/calendar.png" alt="" />
+</div>
+</body>
+</html>
